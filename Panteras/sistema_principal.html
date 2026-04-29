@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cadastro de Pessoas</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <h1>Cadastro</h1>
+
+    <img class="panterinha" src="/pngegg.png" alt="panterinha deitada" />
+    <form class="box" id="formulario">
+      <div class="input_box">
+        <input id="id_nome" type="text" placeholder="Put your name." required />
+        <i class="bx bxs-user"></i>
+      </div>
+
+      <div class="input_box">
+        <input id="id_horario" type="time" placeholder="Horário" required />
+        <i class="bx bxs-time"></i>
+      </div>
+
+      <button class="Cadastrar" type="submit">Cadastrar</button>
+      <button class="consult" id="id_consultar" type="button">Consultar</button>
+    </form>
+
+    <div id="listaPessoas"></div>
+
+    <dialog id="dialogTela">
+      <form method="dialog">
+        <h2>Edite o que deseja:</h2>
+        <input id="id_nome_update" type="text" placeholder="Novo nome" />
+        <input id="id_horario_update" type="time" placeholder="Novo horário" />
+        <div class="botao">
+          <button id="atualizar">Atualizar</button>
+          <button id="fechar">Fechar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script type="module" src="./script_principal.js"></script>
+    <script type="module" src="./pessoa.js"></script>
+  </body>
+</html>
